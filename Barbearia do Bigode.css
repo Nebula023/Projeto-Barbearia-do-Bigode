@@ -1,0 +1,65 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    color: gold;
+    text-align: center;
+    font-size: 40px;
+    text-shadow: 2px 2px 2px black;
+}
+
+.barra-menu {
+    background-color: black;
+    display: flex;
+    justify-content: space-evenly;
+    border-bottom: 2px solid gold;
+    padding: 10px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+
+.barra-menu a {
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    text-shadow: 2px 2px 2px white;
+}
+
+.barra-menu a:hover {
+    background-color: gold;
+    color: black;
+    border-radius: 10px;
+    text-shadow: 2px 2px 2px white;
+    cursor: pointer;
+}
+
+.logo-bigode {
+    text-align: center;
+}
+
+.map {
+    
+    display: flex;
+    padding: 10px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    flex-direction: row-reverse;
+}
+
+.tabela-preco { 
+    color: white;
+    
+}
